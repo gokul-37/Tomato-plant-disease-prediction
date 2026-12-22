@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tomato Leaf Disease Detector</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">🍅</span>
+        <div>
+          <span class="brand-eyebrow">AGRI 108 · Smart Farming</span>
+          <h1>Tomato Leaf Disease Detector</h1>
+        </div>
+      </div>
+      <div id="modelStatus" class="status-pill status-loading" role="status" aria-live="polite">
+        <span class="status-dot"></span>
+        <span id="modelStatusText">Loading model…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="intro">
+      <p>
+        Upload a photo of a tomato leaf to identify the disease and get Integrated Disease
+        Management remedies in <strong>English</strong> and <strong>Tamil</strong>. Everything runs
+        directly in your browser — your image never leaves your device.
+      </p>
+    </section>
+
+    <section class="workspace">
+      <!-- Left: Upload -->
+      <div class="card upload-card">
+        <div class="card-header">
+          <h2>Leaf Image</h2>
+          <span id="imageMeta" class="muted-tag" hidden></span>
+        </div>
+
+        <label id="dropZone" class="drop-zone" for="fileInput">
+          <input id="fileInput" type="file" accept="image/png,image/jpeg,image/webp,image/*" hidden />
+          <div id="uploadPrompt" class="upload-prompt">
+            <div class="upload-icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="17 8 12 3 7 8" />
+                <line x1="12" y1="3" x2="12" y2="15" />
+              </svg>
+            </div>
+            <p class="drop-title">Drop a tomato leaf photo here</p>
+            <p class="drop-sub">or click to browse · JPG, PNG, WebP</p>
+          </div>
+
+          <div id="previewWrap" class="preview-wrap" hidden>
+            <img id="previewImage" alt="Uploaded tomato leaf preview" />
+          </div>
+        </label>
+
+        <div class="actions">
+          <button id="predictBtn" class="btn btn-primary" type="button" disabled>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <span>Analyze Leaf</span>
+          </button>
+          <button id="clearBtn" class="btn btn-secondary" type="button" hidden>Clear</button>
+        </div>
+
+        <p id="errorBanner" class="error-banner" hidden role="alert"></p>
+      </div>
+
+      <!-- Right: Diagnosis -->
+      <div class="card result-card">
+        <div class="card-header">
+          <h2>Diagnosis &amp; Remedy</h2>
+          <span id="inferenceTime" class="muted-tag" hidden></span>
+        </div>
+
+        <div id="emptyState" class="empty-state">
+          <div class="empty-steps">
+            <div class="step">
+              <span class="step-num">1</span>
+              <div>
+                <strong>Upload a leaf</strong>
+                <span>Use a clear, well-lit photo of a single tomato leaf.</span>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step-num">2</span>
+              <div>
+                <strong>Run AI analysis</strong>
+                <span>The 10-class CNN model runs locally in your browser.</span>
+              </div>
+            </div>
+            <div class="step">
+              <span class="step-num">3</span>
+              <div>
+                <strong>Get remedies</strong>
+                <span>Read Integrated Disease Management steps in English or Tamil.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="loadingState" class="loading-state" hidden>
+          <div class="spinner" aria-hidden="true"></div>
+          <p>Analyzing leaf image…</p>
+        </div>
+
+        <div id="resultContent" class="result-content" hidden>
+          <div class="prediction-hero">
+            <div>
+              <span class="eyebrow">Detected Disease</span>
+              <h3 id="diseaseName">—</h3>
+              <p id="scientificName" class="scientific-name"></p>
+            </div>
+            <div class="confidence-box">
+              <span id="confidenceValue" class="confidence-value">—</span>
+              <span class="confidence-label">confidence</span>
+            </div>
+          </div>
+
+          <div class="section-block">
+            <h4>Top Predictions</h4>
+            <div id="topBars" class="prob-list"></div>
+          </div>
+
+          <div class="section-block">
+            <div class="remedy-header">
+              <h4>Integrated Disease Management</h4>
+              <div class="lang-tabs" role="tablist" aria-label="Remedy language">
+                <button class="lang-tab active" data-lang="en" role="tab" aria-selected="true" type="button">English</button>
+                <button class="lang-tab" data-lang="ta" role="tab" aria-selected="false" type="button">தமிழ்</button>
+              </div>
+            </div>
+
+            <div id="remedyEn" class="remedy-box remedy-en"></div>
+            <div id="remedyTa" class="remedy-box remedy-ta" hidden></div>
+          </div>
+
+          <div class="meta-grid">
+            <div class="meta-item">
+              <h4>Symptoms</h4>
+              <ul id="symptomsList" class="bullet-list"></ul>
+            </div>
+            <div class="meta-item">
+              <h4>Favourable Conditions</h4>
+              <ul id="conditionsList" class="bullet-list"></ul>
+            </div>
+          </div>
+
+          <div class="fact-row">
+            <div class="fact-chip">
+              <span class="fact-label">Causal Organism</span>
+              <span id="causalOrganism" class="fact-val">—</span>
+            </div>
+            <div class="fact-chip">
+              <span class="fact-label">Survival</span>
+              <span id="survivalText" class="fact-val">—</span>
+            </div>
+            <div class="fact-chip">
+              <span class="fact-label">Spread</span>
+              <span id="spreadText" class="fact-val">—</span>
+            </div>
+          </div>
+
+          <a id="sourceLink" class="source-link" href="#" target="_blank" rel="noopener noreferrer" hidden>
+            View TNAU Agritech reference ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="library-section">
+      <div class="library-head">
+        <h2>Detectable Diseases</h2>
+        <p>Click any disease below to preview its symptoms and management steps.</p>
+      </div>
+      <div id="diseaseGrid" class="disease-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Built with TensorFlow.js · Remedies sourced from TNAU Agritech Portal</p>
+      <p class="footer-note">AGRI 108 · Runs 100% client-side on Vercel</p>
+    </div>
+  </footer>
+</body>
+</html>

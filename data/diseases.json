@@ -1,0 +1,297 @@
+[
+  {
+    "disease": "Damping Off",
+    "scientificName": "Pythium aphanidermatum",
+    "symptoms": [
+      "Pre-emergence phase : Complete rotting of seedlings.",
+      "Post-emergence phase: Infected tissues become soft and water soaked.",
+      "Seedlings topple over or collapse."
+    ],
+    "causalOrganism": "Pythium aphanidermatum (Edson) Fitzp.",
+    "survival": "Soil, Seed, Water",
+    "spread": "Infected debris",
+    "favourableConditions": [
+      "High humidity, high soil moisture, cloudiness and low temperatures below 24°C for few days.",
+      "Crowded seedlings, dampness due to high rainfall, poor drainage and excess of soil solutes."
+    ],
+    "remedySteps": [
+      "Avoid stagnation of water.",
+      "Use raised beds of 15 cm height.",
+      "Drench with copper oxychloride 50% WP @ 2.5 g/l @ 4 l/sq.m.",
+      "Treat the seeds with metalaxyl-M 31.8% ES @ 2ml/ kg of seeds 24 hours before sowing.",
+      "Treat the seeds with Trichoderma asperellum @ 4 g/kg or Bacillus subtilis @ 10 g/kg of seeds 24 hours before sowing.",
+      "Soil application of Bacillus subtilis @ 2.5 kg/ha with 50 kg of FYM."
+    ],
+    "remedyText": "Avoid stagnation of water.; Use raised beds of 15 cm height.; Drench with copper oxychloride 50% WP @ 2.5 g/l @ 4 l/sq.m.; Treat the seeds with metalaxyl-M 31.8% ES @ 2ml/ kg of seeds 24 hours before sowing.; Treat the seeds with Trichoderma asperellum @ 4 g/kg or Bacillus subtilis @ 10 g/kg of seeds 24 hours before sowing.; Soil application of Bacillus subtilis @ 2.5 kg/ha with 50 kg of FYM.",
+    "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_1.html"
+  },
+  {
+    "disease": "Early Blight",
+    "scientificName": "Alternaria solani",
+    "symptoms": [
+      "Brown spots with concentric rings in a bull's eye pattern with yellow margin.",
+      "Fruit gets infected through calyx or stem attachment.",
+      "Brown concentric rings on fruits."
+    ],
+    "causalOrganism": "Alternaria solani",
+    "survival": "Infected plant debris",
+    "spread": "Infected seed; Conidia carried through rain, wind borne.",
+    "favourableConditions": [
+      "Warm, humid (24-29 degree C), rainy and wet weather."
+    ],
+    "remedySteps": [
+      "Removal and destruction of crop debris.",
+      "Crop rotation.",
+      "Seed treatment: Trichoderma asperellum @ 4g/kg seeds.",
+      "Spray Iprodione 50% WP @ 600 g/ac or Azoxystrobin 23% SC @ 200 ml/ac or Mancozeb 35% SC @ 1 kg/ac or Metiram 70% WG @ 1.0 kg/ac or Pyraclostrobin 20% WG @ 200 g/ac or Zineb 75% WP @ 800 g/ac or Azoxystrobin 18.2%+Difenoconazole 11.4% SC @ 200 ml/ac or Metiram55% + Pyraclostrobin5% WG @ 600 g/ac or Tebuconazole 50% + Trifloxystrobin 25% WG@ 140g/ac"
+    ],
+    "remedyText": "Removal and destruction of crop debris.; Crop rotation.;Seed treatment: Trichoderma asperellum @ 4g/kg seeds.;Spray Iprodione 50% WP @ 600 g/ac or Azoxystrobin 23% SC @ 200 ml/ac or Mancozeb 35% SC @ 1 kg/ac or Metiram 70% WG @ 1.0 kg/ac or Pyraclostrobin 20% WG @ 200 g/ac or Zineb 75% WP @ 800 g/ac or Azoxystrobin 18.2%+Difenoconazole 11.4% SC @ 200 ml/ac or Metiram55% + Pyraclostrobin5% WG @ 600 g/ac or Tebuconazole 50% + Trifloxystrobin 25% WG@ 140g/ac",
+    "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_2.html"
+  },
+  {
+    "disease": "Fusarium wilt",
+    "scientificName": "Fusarium oxysporum",
+    "symptoms": [
+      "Clearing of the veinlets and yellowing of the lower leaves.",
+      "Younger leaves die in succession.",
+      "Petiole and leaves droop and wilt.",
+      "Browning of vascular system.",
+      "Entire plant wilt and die."
+    ],
+    "causalOrganism": "Fusarium oxysporum f.sp. lycopersii (Sacc.) W.C. Snyder & H.N. Hansen",
+    "survival": "In soil as mycelium and chlamydospores",
+    "spread": "Infected debris.; Water and planting equipment",
+    "favourableConditions": [
+      "Dry weather (high soil temperature) and low soil moisture."
+    ],
+    "remedySteps": [
+      "Soil solarization.",
+      "Crop rotation.",
+      "Removal of infected plant.",
+      "Seed treatment with Trichoderma asperellum (viride) @ 4g/kg seeds.",
+      "Seedling dip in B. subtilis @ 5g/l and soil application of B. subtilis@ 1.0 kg with 50 kg of FYM/ac at 30 days of transplanting."
+    ],
+    "remedyText": "Soil solarization.; Crop rotation.; Removal of infected plant.; Seed treatment with Trichoderma asperellum (viride) @ 4g/kg seeds.; Seedling dip in B. subtilis @ 5g/l and soil application of B. subtilis@ 1.0 kg with 50 kg of FYM/ac at 30 days of transplanting.",
+    "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_3.html"
+  },
+  {
+    "disease": "Septoria Leaf Spot",
+    "scientificName": "Septoria lycopersici",
+    "symptoms": [
+      "Small, round to irregular spots with  grey centre and dark margin on leaves.",
+      "Spots coalesce and leaves are blighted.",
+      "Complete defoliation.",
+      "Stems and flowers are affected."
+    ],
+    "causalOrganism": "Septoria lycopersici Speg.",
+    "survival": "Infected plant debris",
+    "spread": "Mycelium or conidia.; Conidia through rain splash or wind.",
+    "favourableConditions": [
+      "High humidity"
+    ],
+    "remedySteps": [
+      "Removal and destruction of affected plant parts.",
+      "Seed treatment :Trichoderma asperellum @ 4g/kg seeds.",
+      "Fluxapyroxad 250 g/l + Pyraclostrobin 250 g/l SC - 200-250 ml/ha."
+    ],
+    "remedyText": "Removal and destruction of affected plant parts.; Seed treatment :Trichoderma asperellum @ 4g/kg seeds.; Fluxapyroxad 250 g/l + Pyraclostrobin 250 g/l SC - 200-250 ml/ha.",
+    "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_4.html"
+  },
+  {
+    "disease": "Late Blight",
+    "scientificName": "Phytophthora infestans",
+    "symptoms": [
+      "Water-soaked black lesions on leaves and stems",
+      "Lesions expand rapidly and the entire leaf becomes necrotic.",
+      "White sporulation (sporangia and sporangiophores) on leaves."
+    ],
+    "causalOrganism": "Phytophthora infestans(Mont.) de Bary",
+    "survival": "Infected Debris",
+    "spread": "Infected Debris.; Wind.",
+    "favourableConditions": [
+      "Cool nights, warm days and extended wet conditions from rain and fog.",
+      "Sporangia formed when RH is < 90%.",
+      "Optimum temp for sporulation is 18 - 22oC."
+    ],
+    "remedySteps": [
+      "Proper drainage.",
+      "Crop rotation.",
+      "Soil application of Trichoderma asperellum (viride) @ 1.0 kg/ac.",
+      "Spray Cyazofamid 34.5% SC @ 80 ml/ac or Azoxystrobin 23% SC @ 200 ml/ac or Mancozeb 35% SC @ 1000 g/ac or Zineb 75% WP @ 800 g/ac or Azoxystrobin 18.2%+ Difenoconazole 11.4% SC @ 200 ml/ac"
+    ],
+    "remedyText": "Proper drainage.; Crop rotation.; Soil application of Trichoderma asperellum (viride) @ 1.0 kg/ac.; Spray Cyazofamid 34.5% SC @ 80 ml/ac or Azoxystrobin 23% SC @ 200 ml/ac or Mancozeb 35% SC @ 1000 g/ac or Zineb 75% WP @ 800 g/ac or Azoxystrobin 18.2%+ Difenoconazole 11.4% SC @ 200 ml/ac",
+    "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_8.html"
+  },
+  {
+    "disease": "Bacterial wilt",
+    "scientificName": "Ralstonia solanacearum",
+    "symptoms": [
+      "Infected plants and soil"
+    ],
+    "causalOrganism": "Ralstonia solanacearum(Smith) Yabuuchi",
+    "survival": "Infected plants and soil",
+    "spread": "Infected plants.; Wounds, soil and implements.",
+    "favourableConditions": [
+      "High soil moisture."
+    ],
+    "remedySteps": [
+      "Crop rotation.",
+      "Disease free seedlings.",
+      "Restriction of irrigation.",
+      "Drenching with bleaching powder @ 4 kg/ac.",
+      "Soil application of neem cake @ 100 kg/acre."
+    ],
+    "remedyText": "Crop rotation.; Disease free seedlings.; Restriction of irrigation.; Drenching with bleaching powder @ 4 kg/ac.; Soil application of neem cake @ 100 kg/acre.",
+    "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_5.html"
+  },
+  {
+    "disease": "Leaf curl",
+    "scientificName": "Tomato leaf curl virus",
+    "symptoms": [
+      "Severe stunting of plants",
+      "Downward rolling and crinkling of the leaves",
+      "Older leaves become leathery and brittle",
+      "Shortening of internodes",
+      "Appearence of more lateral branches - bushy appearance"
+    ],
+    "causalOrganism": "Tomato leaf curl virus (TLCV)",
+    "survival": "",
+    "spread": "Whiteflies.; Movement of infected plants.",
+    "favourableConditions": [],
+    "remedySteps": [
+      "Raising nursery in protected condition.",
+      "Growing Sorghum, Maize or Bajra as barrier crop.",
+      "Use of disease free seeds.",
+      "Yellow sticky traps @ 5nos./ac.",
+      "Remove alternate weed host - Abutilon indicum.",
+      "Spraying Dimethoate 30 EC @ 200 ml/ac or Methyl demeton 25 EC @ 200 ml/ac or Thiamethoxam 25 WG @ 200 g/ac or Imidacloprid 17.8 SL @ 200 ml/ac"
+    ],
+    "remedyText": "Raising nursery in protected condition.; Growing Sorghum, Maize or Bajra as barrier crop.; Use of disease free seeds.; Yellow sticky traps @ 5nos./ac.; Remove alternate weed host - Abutilon indicum.; Spraying Dimethoate 30 EC @ 200 ml/ac or Methyl demeton 25 EC @ 200 ml/ac or Thiamethoxam 25 WG @ 200 g/ac or Imidacloprid 17.8 SL @ 200 ml/ac",
+    "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_6.html"
+  },
+  {
+    "disease": "Tomato Spotted Wilt",
+    "scientificName": "Groundnut bud necrosis virus / Tomato spotted wilt virus",
+    "symptoms": [
+      "Severe stunting .",
+      "Chlorotic or necrotic ringson leaves.",
+      "Thickening of veins and bronzing of young leaves.",
+      "Growing tips die-back and wilt.",
+      "Yellow areas with concentric circular markings  in fruit.",
+      "Discoloration of seed."
+    ],
+    "causalOrganism": "Groundnut bud necrosis virus / Tomato spotted wilt virus",
+    "survival": "",
+    "spread": "Infected plants.; Thrips, Frankliniella schultzii, Scirtothrips dorsalis.",
+    "favourableConditions": [],
+    "remedySteps": [
+      "Use of healthy seedlings for transplanting.",
+      "Rouging of infected plants upto 45 days of planting .",
+      "Growing sorghum, maize or bajra as barrier crop.",
+      "Apply any one of the following insecticide: Cyantraniliprole 10.26 OD @ 900 ml/ha,Thiamethoxam 70 WS @ 300 ml / ha,Imidachloprid 17.8 SL @ 250 ml / ha."
+    ],
+    "remedyText": "Use of healthy seedlings for transplanting.; Rouging of infected plants upto 45 days of planting .; Growing sorghum, maize or bajra as barrier crop.; Apply any one of the following insecticide: Cyantraniliprole 10.26 OD @ 900 ml/ha,Thiamethoxam 70 WS @ 300 ml / ha,Imidachloprid 17.8 SL @ 250 ml / ha.",
+    "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_7.html"
+  },
+  {
+    "disease": "Bacterial stem and fruit canker",
+    "scientificName": "Clavibacter michiganensis sub sp. michiganensis",
+    "symptoms": [
+      "Seedlings, leaves, stem and fruits are affected",
+      "Spots on leaves, stems and fruits",
+      "White blister like spots in the margins of leaves and turn brown.",
+      "Wilting of leaves and shoots, streaks on stems and petioles.",
+      "Small, water soaked spots with white halo on fruits.",
+      "Centre of spots become slightly raised",
+      "tan coloured and rough",
+      "Cankers develop and form  cracks",
+      "slimy bacterial ooze through cracks.",
+      "Vascular discolouration."
+    ],
+    "causalOrganism": "Clavibacter michiganensis subsp. michiganensis(Smith) Davis",
+    "survival": "In Infected debris",
+    "spread": "Infected plant debris and seed.; Rain splash",
+    "favourableConditions": [
+      "Soil temperature - 28°C.",
+      "High humidity or persistent dew.",
+      "Moist weather with intermittent showers"
+    ],
+    "remedySteps": [
+      "Field sanitation.",
+      "Crop rotation with non host crops.",
+      "Use of disease free seeds.",
+      "Disinfection of tools and implements.",
+      "Removal of weeds"
+    ],
+    "remedyText": "Field sanitation.; Crop rotation with non host crops.; Use of disease free seeds.; Disinfection of tools and implements.; Removal of weeds",
+    "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_9.html"
+  },
+  {
+    "disease": "Powdery Mildew",
+    "scientificName": "Leveillula taurica / Oidiopsis neolycopersici",
+    "symptoms": [
+      "Irregular, bright yellow blotches with yellow halo appear on leaves.",
+      "Abundant white sporulation in the infected area of leaves"
+    ],
+    "causalOrganism": "âLeveillula taurica (Oidiopsis sicula) Oidiopsis type",
+    "survival": "Obligate parasite",
+    "spread": "Infected Debris.; Wind.",
+    "favourableConditions": [
+      "Warm and dry weatherC."
+    ],
+    "remedySteps": [
+      "Field sanitation.",
+      "Spray Propiconazole 25% EC @200 ml/ac.",
+      "Seed treatment with Bacillus subtilis @ 10 g/kg seeds"
+    ],
+    "remedyText": "Field sanitation.; Spray Propiconazole 25% EC @200 ml/ac.; Seed treatment with Bacillus subtilis @ 10 g/kg seeds",
+    "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_10.html"
+  },
+  {
+    "disease": "Bacterial leaf spot",
+    "scientificName": "Xanthomonas axonopodis pv. vesicatoria",
+    "symptoms": [
+      "Small, brown, water soaked, circular spots with yellow halo on leaves.",
+      "Defoliation of older leaves.",
+      "Small, water-soaked spots on green fruit .",
+      "Centre of spots become irregular, light brown with sunken and scabby surface."
+    ],
+    "causalOrganism": "Xanthomonas axonopodis pv. vesicatoria (ex Doidge) Vauterin",
+    "survival": "Infected debris",
+    "spread": "Infected plant debris and seed.; Rain splash",
+    "favourableConditions": [
+      "Moist weather and splattering rains.",
+      "High humidity or persistent dew."
+    ],
+    "remedySteps": [
+      "Use of disease free seed.",
+      "Spray Streptocycline 40-100 ppm (20 g/ac)."
+    ],
+    "remedyText": "Use of disease free seed.; Spray Streptocycline 40-100 ppm (20 g/ac).",
+    "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_11.html"
+  },
+  {
+    "disease": "Mosaic",
+    "scientificName": "Cucumber mosaic virus",
+    "symptoms": [
+      "Light and dark green mottling on leaves",
+      "Wilting of young leaves",
+      "Leaflets distorted and puckered",
+      "Fern leaf symptoms",
+      "Stunted growth  \t  ."
+    ],
+    "causalOrganism": "Tomato Mosaic Virus",
+    "survival": "Infected debris",
+    "spread": "In Infected debris.; Contact with clothes, hand of labourers and implements.",
+    "favourableConditions": [
+      "Temperature, day length and light intensity, variety, age of the plant at infection and the virulence of the strain of CMV."
+    ],
+    "remedySteps": [
+      "Disease free seeds.",
+      "Removal of infected plants.",
+      "Crop rotation"
+    ],
+    "remedyText": "Disease free seeds.; Removal of infected plants.; Crop rotation",
+    "url": "https://agritech.tnau.ac.in/crop_protection/tomato_diseases_12.html"
+  }
+]
