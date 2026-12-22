@@ -1,6 +1,14 @@
 # AGRI 108
 A powerful deep-learning pipeline for automated tomato leaf disease classification, built using a custom CNN architecture enhanced with Efficient Channel Attention (ECA). This model is designed for high accuracy, fast training, and real-world agricultural deployment.
 
+## 🌐 Static Webpage (Vercel-Ready)
+
+The repository root contains a standalone **HTML/CSS/JS + TensorFlow.js** webpage (`index.html`, `styles.css`, `app.js`, `model/`, `data/`) that runs the trained CNN model directly in the browser — no Python server or Streamlit required.
+
+- Upload or drag-and-drop a tomato leaf photo to detect the disease and view top-3 probabilities.
+- View Integrated Disease Management remedies in **English** and **Tamil**, plus symptoms and favourable conditions.
+- Original Streamlit app, notebook, `.h5` model, and dataset CSV are kept under `streamlit_app/`.
+
 ## 🚀 Key Features
 
 🧠 Custom CNN + ECA Attention
